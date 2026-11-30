@@ -1,5 +1,159 @@
 [
   {
+    "title": "The US solar manufacturing landscape in 2026",
+    "summary": "Having watched the global solar industry move from tens of megawatts annual demand to levels in excess of 500 GW by the early 2020s, the United States is finally making moves to create a silicon-based ecosystem to allow...",
+    "link": "https://www.pv-magazine.com/2026/11/30/the-us-solar-manufacturing-landscape-in-2026/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": 840,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "US solar module inventories hit record as prices ease ahead of tariffs",
+    "summary": "US solar module inventories reached 589 MW in the third quarter of 2026 as average transaction prices eased to $0.35/W, with buyers stocking up ahead of Dec. 4 minimum import prices, according to A1 SolarStore. The post...",
+    "link": "https://www.pv-magazine.com/2026/11/30/us-solar-module-inventories-hit-record-as-prices-ease-ahead-of-tariffs/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Hoymiles launches 125 kW/522 kWh four-hour C&I storage system",
+    "summary": "The HoyUltra 522A doubles the storage capacity of its predecessor as longer durations become more relevant for commercial and industrial (C I) sites. The post Hoymiles launches 125 kW/522 kWh four-hour C I storage...",
+    "link": "https://www.pv-magazine.com/2026/11/30/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "US battery fleet grows 49% with 18.2 GW added in 12 months, says EIA",
+    "summary": "US utility-scale battery storage capacity reached 55.7 GW in September 2026, up 48.6% year on year, while developers reported plans for a further 24.3 GW of net additions by September 2027, according to the US Energy...",
+    "link": "https://www.pv-magazine.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
+    "summary": "Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of storage duration and...",
+    "link": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": 620,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "EU crisis relief favors fossil fuels over electrification",
+    "summary": "Most of the relief European governments rolled out during this year's fossil fuel price shock went to cutting the cost of oil-based fuels, while electricity still carries heavier taxes and levies than gas in most member...",
+    "link": "https://www.pv-magazine.com/2026/11/30/eu-crisis-relief-favors-fossil-fuels-over-electrification/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
+    "summary": "The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power. The post EBRD weighs funding...",
+    "link": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "India installs 35.2 GW of solar in first nine months of 2026",
+    "summary": "India installed 24.4 GW of utility-scale solar and 9.8 GW of rooftop PV capacity in the first nine months of 2026, according to JMK Research. The analysts expect the country to add another 19.5 GW over the next two...",
+    "link": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": 356,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
+    "summary": "Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects. The post Pacific Hydro...",
+    "link": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": 156,
+    "category": "Hydro",
+    "major": false
+  },
+  {
+    "title": "Romania targets 70% smart meter coverage by 2028",
+    "summary": "Romania's distribution operators plan to integrate more than 3.35 million additional consumption points into smart metering systems over the next two years, according to the country's energy regulator. The post Romania...",
+    "link": "https://www.pv-magazine.com/2026/11/30/romania-targets-70-smart-meter-coverage-by-2028/",
+    "source": "pv magazine",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "RE-Alliance — The Power of Friends",
+    "summary": "RE-Alliance was set up to listen to the voices of the landowners hosting renewable energy projects and to advocate for fairness. Many of the communities hosting renewable energy projects in Australia’s regions fear that...",
+    "link": "https://cleantechnica.com/2026/11/30/re-alliance-the-power-of-friends/",
+    "source": "CleanTechnica",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": 36,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "US energy projects are getting dirtier as House considers fast-track approvals",
+    "summary": "Bulk of projects awaiting grid connection are battery and solar – but planet-heating gas shows biggest recent growth The largest rollback of US environmental laws in a generation will, proponents argue, unleash a...",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+    "source": "The Guardian",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+    "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email , free app or daily news podcast Snowy Hydro warned the...",
+    "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
+    "source": "The Guardian",
+    "date": "2026-11-30",
+    "edition": "global",
+    "region": null,
+    "category": "Hydro",
+    "major": false
+  },
+  {
+    "title": "The Honourable Tim Hodgson, Minister of Energy and Natural Resources: “Canada’s New Forest Sector Strategy”",
+    "summary": "The question is not whether Canada’s forest sector has a future. The question is whether we’re going to do away with old-fashioned, band-aid solutions and, instead, forge a bold path forward and invest in a real...",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/the-honourable-tim-hodgson-minister-of-energy-and-natural-resources-canadas-new-forest-sector-strategy.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-11-30",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
     "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
     "summary": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods. Combined with battery...",
     "link": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
@@ -220,7 +374,7 @@
     "major": false
   },
   {
-    "title": "Musk Space Based Data Center Idea Is A Betrayal Of Humanity",
+    "title": "Musk’s Space-Based Data Center Idea Is A Betrayal Of Humanity",
     "summary": "Despite copious evidence that Elon Musk is little more than a snake oil salesman and carnival barker like P. T. Barnum, the world continues to believe the man is somehow smarter than the rest of us. Few seem to realize...",
     "link": "https://cleantechnica.com/2026/11/27/musk-space-based-data-center-idea-is-a-betrayal-of-humanity/",
     "source": "CleanTechnica",
