@@ -1,5 +1,126 @@
 [
   {
+    "title": "Vietnam targets 5.6 GW of new rooftop solar by end of 2027",
+    "summary": "The Ministry of Industry and Trade has proposed allocating specific rooftop solar capacity targets to Vietnam's 34 provinces and cities, with an aim to install 2,630 MW by the end of March 2027. The post Vietnam targets...",
+    "link": "https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Floating solar could generate 6% more power in Central and South America",
+    "summary": "A study of floating PV projects in Nicaragua, Honduras and Guyana finds that they could produce 5.6% to 6% more electricity than comparable land-based systems, with hydropower integration reducing investment costs in...",
+    "link": "https://www.pv-magazine.com/2026/12/03/floating-solar-could-generate-6-more-power-in-central-and-south-america/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": 840,
+    "category": "Innovation",
+    "major": false
+  },
+  {
+    "title": "Costa Rica study proposes roadmap for energy communities",
+    "summary": "A study by researchers at the University of Costa Rica and the Autonomous University of Barcelona identifies regulatory barriers to energy communities and proposes a three-stage reform plan covering collective...",
+    "link": "https://www.pv-magazine.com/2026/12/03/costa-rica-study-proposes-roadmap-for-energy-communities/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Japan’s aging solar fleet should add batteries before FIT support ends",
+    "summary": "Japanese solar plants coming off their 20-year feed-in tariffs (FITs) can stay profitable if they sell power at JPY 12 ($0.075)/kWh or more, but adding batteries to lift returns will pay off only if owners act while...",
+    "link": "https://www.pv-magazine.com/2026/12/03/japans-aging-solar-fleet-should-add-batteries-before-fit-support-ends/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": 392,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Hithium presents energy storage solutions for AIDC and other markets at RE+ 26",
+    "summary": "In an interview at RE+ 26, HiTHIUM Product Manager Zetian Xu said that while sodium-ion battery technology will play an important role as the energy storage market grows, it will not replace lithium-ion technology. The...",
+    "link": "https://www.pv-magazine.com/2026/12/03/hithium-presents-energy-storage-solutions-for-aidc-and-other-markets-at-re-26/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Brazil’s first battery capacity auction awards 2.17 GW at 53.58% discount",
+    "summary": "Brazil’s first capacity reserve auction for battery energy storage systems (BESS) awarded 2.17 GW of power availability across 69 projects, at an average fixed revenue of BRL 817,036 ($146,150)/MW per year, while a...",
+    "link": "https://www.pv-magazine.com/2026/12/03/brazils-first-battery-capacity-auction-awards-2-17-gw-at-53-58-discount/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": 76,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "TCL Solar unveils 810 W back-contact solar module with 26.1% efficiency",
+    "summary": "The Chinese manufacturer has unveiled an 810 W back-contact solar module with a power conversion efficiency of 26.1% and a bifaciality factor of 80%. Based on 210 mm wafers, the panel is designed for utility-scale solar...",
+    "link": "https://www.pv-magazine.com/2026/12/03/tcl-solar-unveils-810-w-back-contact-solar-module-with-26-1-efficiency/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": 156,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Peru inaugurates 94.2 MW solar plant at 403.5 MW hybrid complex",
+    "summary": "Orygen has commissioned the 94.22 MW Wayra Solar plant in Peru’s Ica region, completing a 403.52 MW wind and solar complex, with plans to add a 40 MW battery energy storage system (BESS). The post Peru inaugurates 94.2...",
+    "link": "https://www.pv-magazine.com/2026/12/03/peru-inaugurates-94-2-mw-solar-plant-at-403-5-mw-hybrid-complex/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Burden of proof",
+    "summary": "A ‘Made in USA’ label indicates where a product was manufactured but not who owns the factory, whose technology it licenses, or where the materials were sourced. For battery energy storage systems (BESS) claiming US...",
+    "link": "https://www.pv-magazine.com/2026/12/03/burden-of-proof/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": 840,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Gradient brings window heat pump with COP of 4.04 to residential market",
+    "summary": "The US company's reversible air-source heat pump features a nominal heating capacity of 2.64 kW and a cooling capacity of 2.73 kW. The system uses R32 as the refrigerant and can operate in heating mode at outdoor...",
+    "link": "https://www.pv-magazine.com/2026/12/03/gradient-brings-window-heat-pump-with-cop-of-4-04-to-residential-market/",
+    "source": "pv magazine",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Belt of 68 new Kempower EV fast chargers headed for Quebec",
+    "summary": "Pétroles Cadeko's Sprint charging network will stretch from Abitibi-Témiscamingue region to the Gaspé Peninsula The post Belt of 68 new Kempower EV fast chargers headed for Quebec appeared first on Electric Autonomy...",
+    "link": "https://electricautonomy.ca/charging/charging-networks/2026-12-02/kempower-quebec-recharge-sprint-network/",
+    "source": "Electric Autonomy Canada",
+    "date": "2026-12-03",
+    "edition": "canada",
+    "region": "QC",
+    "category": "Research",
+    "major": false
+  },
+  {
     "title": "IP risks that can undermine a deal",
     "summary": "Solar and storage M A activity in 2026 is increasing the pressure on buyers and sellers to identify intellectual property risks before they delay or derail a transaction or undermine its value. The post IP risks that...",
     "link": "https://www.pv-magazine.com/2026/12/02/ip-risks-that-can-undermine-a-deal/",
@@ -30,6 +151,28 @@
     "edition": "global",
     "region": 840,
     "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Parliamentary Secretary Claude Guay to deliver remarks at significant mining fleet agreement signing ceremony",
+    "summary": "Parliamentary Secretary to the Minister of Energy and Natural Resources Claude Guay will deliver remarks at a signing ceremony to mark a major mining fleet agreement among Troilus Mining Corp., Hitachi Construction...",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/parliamentary-secretary-claude-guay-to-deliver-remarks-at-significant-mining-fleet-agreement-signing-ceremony.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-02",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "SoS Zerucelli to make clean energy announcement in Ontario",
+    "summary": "The Honourable John Zerucelli, Secretary of State for Labour, will make a clean energy announcement in Ontario. A media availability will follow.",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/sos-zerucelli-to-make-clean-energy-announcement-in-ontario.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-02",
+    "edition": "canada",
+    "region": "ON",
+    "category": "Research",
     "major": false
   },
   {
@@ -539,14 +682,14 @@
     "major": false
   },
   {
-    "title": "The Proof Is In The Lettuce: Perovskite Makes Things Grow Better",
-    "summary": "Greenhouse lettuce thrives under natural sunlight filtered through specialized glass from the perovskite solar startup UbiQD, while conserving water resources, too. The post The Proof Is In The Lettuce: Perovskite Makes...",
+    "title": "The Proof Is In The Lettuce: Quantum Dots Make Things Grow Better",
+    "summary": "Greenhouse lettuce thrives under natural sunlight filtered through specialized glass from the US startup UbiQD, while conserving water resources, too. The post The Proof Is In The Lettuce: Quantum Dots Make Things Grow...",
     "link": "https://cleantechnica.com/2026/11/27/perovskite-solar-quantum-dots-lettuce-water-conservation-ubiqd/",
     "source": "CleanTechnica",
     "date": "2026-11-27",
     "edition": "global",
     "region": null,
-    "category": "Innovation",
+    "category": "Solar",
     "major": false
   },
   {
