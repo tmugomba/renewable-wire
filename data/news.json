@@ -1,5 +1,203 @@
 [
   {
+    "title": "South Korea to fund grid storage and solar in 2027 climate budget",
+    "summary": "The South Korean energy ministry says it will spend 15.8% more next year, with new money for transmission-side batteries, virtual transmission lines, factory-roof solar and 1,500 community solar villages. The post South...",
+    "link": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+    "summary": "The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs. The post China connects 100 MW/400 MWh grid-forming vanadium flow battery...",
+    "link": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": 156,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement",
+    "summary": "CHN Energy has launched supplier prequalification for 6 GW of solar modules, while China Three Gorges and China Longyuan Power have shortlisted suppliers for 5.24 GW and 3 GW of modules, respectively. The three...",
+    "link": "https://www.pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": 156,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "The Hydrogen Stream: HydrogenPro files for bankruptcy",
+    "summary": "In other news, Orica and HD Hydrogen have secured financing, and Azerbaijan could start exporting green hydrogen in 2036. Researchers have identified potential underground hydrogen storage capacity in Sicily, while...",
+    "link": "https://www.pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Hydro",
+    "major": false
+  },
+  {
+    "title": "TotalEnergies closes purchase of Shell’s Dutch solar and wind parks",
+    "summary": "TotalEnergies has taken over solar and wind assets in the Netherlands from Shell. The post TotalEnergies closes purchase of Shell s Dutch solar and wind parks appeared first on pv magazine Global .",
+    "link": "https://www.pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar-and-wind-parks/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": 528,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "JinkoSolar files patent suit against Tongwei, JA Solar takes legal action against Longi in Europe",
+    "summary": "JinkoSolar and JA have initiated separate patent proceedings against Tongwei and Longi, respectively, at Europe’s Unified Patent Court (UPC), marking a renewed wave of intellectual property disputes among Chinese solar...",
+    "link": "https://www.pv-magazine.com/2026/12/04/jinkosolar-files-patent-suit-against-tongwei-ja-solar-takes-legal-action-against-longi-in-europe/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": 156,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Denmark increases solar subsidies for multi-storey residential buildings",
+    "summary": "Denmark plans to allocate an additional DKK 20 million ($2.9 million) annually from 2027 to 2030 to support solar installations on multi-storey residential buildings. The post Denmark increases solar subsidies for...",
+    "link": "https://www.pv-magazine.com/2026/12/04/denmark-increases-solar-subsidies-for-multi-storey-residential-buildings/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Distributed solar gains traction in Bangladesh amid attractive incentives",
+    "summary": "Government incentives and pressure from global apparel buyers are accelerating rooftop PV adoption in Bangladesh. Industry estimates put industrial rooftop solar capacity at more than 1 GW, with EPC contractors...",
+    "link": "https://www.pv-magazine.com/2026/12/04/distributed-solar-gains-traction-in-bangladesh-amid-attractive-incentives/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Researchers use historical cloud patterns to improve solar forecasting",
+    "summary": "Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, desert, subtropical and...",
+    "link": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "November irradiance rises in northern Europe as storms cloud the south",
+    "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that November saw a sharp north–south divide in European solar irradiance, with clear skies driving levels 20–30% above average across northern...",
+    "link": "https://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/",
+    "source": "pv magazine",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Trump Fails To Fight Offshore Wind Turbines, Again",
+    "summary": "After blowing hard against the offshore wind industry since taking office last year, US President Donald Trump is suddenly changing his tune with the signing of the new BAAJA bill. What gives? The post Trump Fails To...",
+    "link": "https://cleantechnica.com/2026/12/03/us-offshore-wind-wins-trump-loses-baaja/",
+    "source": "CleanTechnica",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "Solar Power Boom Hits Deep Red State, Even Before BAAJA",
+    "summary": "The politically conservative state of Missouri illustrates how solar power has already flexed its muscles, even before the new BAAJA permitting reform bill was signed into law. The post Solar Power Boom Hits Deep Red...",
+    "link": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren/",
+    "source": "CleanTechnica",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Behind-the-Meter Energy Storage INSIDE Residential Multifamily Buildings — A Year of Success",
+    "summary": "In this episode, Scott Cooney sits down with Jon Williams, CEO of Viridi Energy, a multinational corporation with energy storage manufacturing in Buffalo and California, to discuss the future of manufacturing in the...",
+    "link": "https://cleantechnica.com/2026/12/03/behind-the-meter-energy-storage-inside-residential-multifamily-buildings-a-year-of-success/",
+    "source": "CleanTechnica",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges",
+    "summary": "After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve project economics across...",
+    "link": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/",
+    "source": "CleanTechnica",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
+    "summary": "With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeowners have the...",
+    "link": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
+    "source": "CleanTechnica",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
+    "summary": "In the past few weeks, the United States has witnessed a staggering coincidence of technology disruptions, a nationwide FAA Ground Stop, and outages at the NSA, Apple, JP Morgan Chase, and Microsoft, to name just a few...",
+    "link": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
+    "source": "CleanTechnica",
+    "date": "2026-12-04",
+    "edition": "global",
+    "region": 840,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Canada invests in Ontario’s electricity grid to enhance reliability and efficiency",
+    "summary": "Today, the Honourable John Zerucelli, Secretary of State for Labour, announced nearly $9 million in funding from Natural Resources Canada’s Smart Renewables and Electrification Pathways Program (SREPs) to modernize...",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-ontarios-electricity-grid-to-enhance-reliability-and-efficiency.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-04",
+    "edition": "canada",
+    "region": "ON",
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Ottawa maintains $5,000 EV rebate for 2027. But where does Canada stand in the decarbonization race?",
+    "summary": "Despite the electric vehicle rebate extension, a new report suggests Canada is not yet a global leader when it comes to being “a clean energy superpower” The post Ottawa maintains $5,000 EV rebate for 2027. But where...",
+    "link": "https://electricautonomy.ca/policy-regulations/2026-12-04/federal-ev-rebate-5000-2027/",
+    "source": "Electric Autonomy Canada",
+    "date": "2026-12-04",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
     "title": "Vietnam targets 5.6 GW of new rooftop solar by end of 2027",
     "summary": "The Ministry of Industry and Trade has proposed allocating specific rooftop solar capacity targets to Vietnam's 34 provinces and cities, with an aim to install 2,630 MW by the end of March 2027. The post Vietnam targets...",
     "link": "https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/",
@@ -118,6 +316,17 @@
     "edition": "canada",
     "region": "QC",
     "category": "Research",
+    "major": false
+  },
+  {
+    "title": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026",
+    "summary": "American families and businesses are feeling the pressure of rising electricity costs, while demand for power continues to grow. Meeting that demand will require building more energy infrastructure faster. President...",
+    "link": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/",
+    "source": "CleanTechnica",
+    "date": "2026-12-03",
+    "edition": "global",
+    "region": 840,
+    "category": "Solar",
     "major": false
   },
   {
@@ -1393,7 +1602,7 @@
     "date": "2026-11-23",
     "edition": "global",
     "region": null,
-    "category": "Solar",
+    "category": "Wind",
     "major": false
   },
   {
@@ -1668,7 +1877,7 @@
     "date": "2026-11-20",
     "edition": "global",
     "region": 840,
-    "category": "Solar",
+    "category": "Wind",
     "major": false
   },
   {
