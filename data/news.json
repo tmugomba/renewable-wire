@@ -1,5 +1,181 @@
 [
   {
+    "title": "Sustainability: Promising potential",
+    "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for Sustainability. Keep an eye out for the other categories...",
+    "link": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
+    "summary": "US solar installations hit 10.4 GW in the third quarter of 2026, lifting cumulative capacity to 310 GW, while developers secured a 250 GW pipeline of projects eligible for federal tax credits. The post US solar capacity...",
+    "link": "https://www.pv-magazine.com/2026/12/08/us-solar-capacity-tops-300-gw-as-developers-secure-250-gw-pipeline/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage",
+    "summary": "8SOL plans to combine a 512 MWp solar plant, a 57.6 MW/228.6 MWh battery system, goat farming and 70 hectares of crops in a $293.5 million project in Colombia. The post Colombia s 8SOL plans 512 MW agrivoltaic project...",
+    "link": "https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Brazil and China extend solar industry cooperation agreement for five years",
+    "summary": "The Brazilian Photovoltaic Solar Energy Association (Absolar), the China Photovoltaic Industry Association (CPIA) and the China International Economic and Technical Cooperation Center (CIETC) have renewed their...",
+    "link": "https://www.pv-magazine.com/2026/12/08/brazil-and-china-extend-solar-industry-cooperation-agreement-for-five-years/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": 156,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Algeria’s Sonelgaz tenders for 300 MW of battery storage at solar plants",
+    "summary": "Algerian state-owned utility Sonelgaz has launched a tender for 300 MW of battery storage at three existing solar plants in El Oued, M’Ghaïer and Biskra, Algeria. The post Algeria s Sonelgaz tenders for 300 MW of...",
+    "link": "https://www.pv-magazine.com/2026/12/08/algerias-sonelgaz-tenders-for-300-mw-of-battery-storage-at-solar-plants/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Chile to combine solar, batteries, green hydrogen for data center backup",
+    "summary": "German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and...",
+    "link": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Hydro",
+    "major": false
+  },
+  {
+    "title": "Fraunhofer researchers advance PEM electrolyzers towards mass production",
+    "summary": "Research under Fraunhofer ISE's H2Giga initiative has focused on improving stack manufacturing and accelerating materials testing in proton exchange membrane electrolyzers. The post Fraunhofer researchers advance PEM...",
+    "link": "https://www.pv-magazine.com/2026/12/08/fraunhofer-researchers-advance-pem-electrolyzers-towards-mass-production/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Australia’s rooftop solar installations hit record 3.47 GW through November",
+    "summary": "Australia registered 3.47 GW of new small-scale solar capacity in the first 11 months of 2026, 39% more than at the same point in 2025, while home battery installations also recorded their strongest month since April...",
+    "link": "https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": 36,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "What it takes to build bankable solar-plus-storage projects in Europe",
+    "summary": "Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets. Grid connection constraints, contractual complexity...",
+    "link": "https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "The reliability challenge of solar’s ‘terawatt toddlers’",
+    "summary": "Experts speaking at pv magazine Week Europe 2026 explained that rapid technological innovation, larger module formats, thinner glass and persistent cost pressures are creating new challenges for PV quality and...",
+    "link": "https://www.pv-magazine.com/2026/12/08/the-reliability-challenge-of-solars-terawatt-toddlers/",
+    "source": "pv magazine",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Natural Gas Generation Set Summer Record As Renewables Gained Market Share",
+    "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and...",
+    "link": "https://cleantechnica.com/2026/12/07/natural-gas-generation-set-summer-record-as-renewables-gained-market-share/",
+    "source": "CleanTechnica",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": 840,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Commercial Rooftop Solar Survives OBBB, Readies Self For Fresh Burst Of Activity",
+    "summary": "OBBB or not, activity continues to stir in the commercial rooftop solar industry, with an assist from the community solar movement. The post Commercial Rooftop Solar Survives OBBB, Readies Self For Fresh Burst Of...",
+    "link": "https://cleantechnica.com/2026/12/08/baaja-commercial-rooftop-solar-community-cbre-us/",
+    "source": "CleanTechnica",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed By New BAAJA Reforms",
+    "summary": "Solar power advocates are looking forward to a fresh burst of activity once the new BAAJA permitting reforms kick in. The post 250 Gigawatts That s Gigawatts Of Solar Power Unleashed By New BAAJA Reforms appeared first...",
+    "link": "https://cleantechnica.com/2026/12/08/solar-power-capacity-doubles-us-baaja-seia-report/",
+    "source": "CleanTechnica",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
+    "summary": "Crisis-hit Neso calls on generators to make more capacity available on Tuesday, in sixth warning in a fortnight Great Britain faced an electricity squeeze for the second day in a row on Tuesday, the grid operator...",
+    "link": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
+    "source": "The Guardian",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": 826,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
+    "summary": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime...",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+    "source": "The Guardian",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Minister Hodgson to make Critical Minerals Production and Resilience Alliance announcement",
+    "summary": "The Minister of Energy and Natural Resources, the Honourable Tim Hodgson, will make an announcement regarding critical minerals.",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/minister-hodgson-to-make-critical-minerals-production-and-resilience-alliance-announcement.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-08",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
     "title": "Inverters: Stepping up to solid-state",
     "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category, and today it's time for Inverters. Keep an eye out for the other categories being...",
     "link": "https://www.pv-magazine.com/2026/12/07/inverters-stepping-up-to-solid-state/",
@@ -1822,7 +1998,7 @@
     "date": "2026-11-23",
     "edition": "global",
     "region": null,
-    "category": "Solar",
+    "category": "Wind",
     "major": false
   },
   {
