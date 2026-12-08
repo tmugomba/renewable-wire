@@ -1,5 +1,137 @@
 [
   {
+    "title": "Inverters: Stepping up to solid-state",
+    "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category, and today it's time for Inverters. Keep an eye out for the other categories being...",
+    "link": "https://www.pv-magazine.com/2026/12/07/inverters-stepping-up-to-solid-state/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "China imposes stricter grid connection deadlines for renewables",
+    "summary": "China has introduced stricter grid access regulations for renewable energy and energy storage projects, establishing mandatory connection deadlines and stronger enforcement mechanisms. The rules, effective Jan. 1, 2027...",
+    "link": "https://www.pv-magazine.com/2026/12/07/china-imposes-stricter-grid-connection-deadlines-for-renewables/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": 156,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Key takeaways from Sustainable Solutions 2026 in Düsseldorf, Germany",
+    "summary": "Germany’s Sustainable Solutions Düsseldorf 2026 trade show, a rebrand from the former Solar Solutions, took place this week, bringing installers and trades from the DACH and Benelux region to 200 exhibitors. The post...",
+    "link": "https://www.pv-magazine.com/2026/12/07/key-takeaways-from-sustainable-solutions-2026-in-dusseldorf-germany/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": 276,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Brazil’s storage auctions secure 3 GW of capacity, confirm competitiveness of local content",
+    "summary": "Brazil’s first two battery storage auctions secured 3 GW of power capacity at prices around 67% below those of thermal power plants contracted in March. Systems with local content accounted for 72.5% of the contracted...",
+    "link": "https://www.pv-magazine.com/2026/12/07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": 76,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Agrivoltaics could generate 32.8 TW using 1% of global agricultural land",
+    "summary": "A Global Solar Council position paper says agrivoltaics, which currently account for up to 7% of global installed PV capacity, could scale up to a theoretical 32.8 TW, with Africa offering the greatest regional...",
+    "link": "https://www.pv-magazine.com/2026/12/07/agrivoltaics-could-generate-32-8-tw-using-1-of-global-agricultural-land/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "India’s Websol expands into independent power production",
+    "summary": "Websol Energy System, a manufacturer of solar cells and modules, has incorporated Websol Power Infra as a wholly owned subsidiary to undertake the business of independent power production (IPP). The post India’s Websol...",
+    "link": "https://www.pv-magazine.com/2026/12/07/websol-sets-up-ipp-subsidiary/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": 356,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Scientists rank thermal-chemical PV recycling above seven rival methods",
+    "summary": "An international research team has found that pairing heat-based separation with wet-chemical processing gets the most material back from old solar panels at the lowest environmental cost, ahead of seven alternative...",
+    "link": "https://www.pv-magazine.com/2026/12/07/scientists-rank-thermal-chemical-pv-recycling-above-seven-rival-methods/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Panama plans 100 MW renewable energy auction with mandatory storage",
+    "summary": "Panama’s National Energy Secretariat has instructed state-owned grid operator ETESA to prepare an auction for renewable energy projects paired with four- to six-hour battery energy storage systems (BESS), with supply...",
+    "link": "https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Solar, storage, electrification can cut European household energy bills by up to 76%",
+    "summary": "Analysis based on households in Berlin, Germany and Malmö, Sweden finds pairing rooftop solar and storage with heat pumps and electric vehicles could lead to annual energy cost savings in excess of €5,100 ($5,536). The...",
+    "link": "https://www.pv-magazine.com/2026/12/07/solar-storage-electrification-can-cut-european-household-energy-bills-by-up-to-76/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": 276,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "LG Energy Solution partly resumes battery production after cyberattack",
+    "summary": "LG Energy Solution has restored production at seven of its 15 global facilities after taking them offline in response to a cyberattack detected on Dec. 6. The post LG Energy Solution partly resumes battery production...",
+    "link": "https://www.pv-magazine.com/2026/12/07/lg-energy-solution-partly-resumes-battery-production-after-cyberattack/",
+    "source": "pv magazine",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
+    "summary": "Fifth alert in two weeks calls on generators to provide more backup electricity amid renewed focus on operator’s work after CEO’s abrupt exit Great Britain’s grid operator issued a power supply alert for the fifth time...",
+    "link": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
+    "source": "The Guardian",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": 826,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
+    "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear...",
+    "link": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
+    "source": "The Guardian",
+    "date": "2026-12-07",
+    "edition": "global",
+    "region": 36,
+    "category": "Hydro",
+    "major": false
+  },
+  {
     "title": "‘Standalone PV is pretty much dead in Germany’",
     "summary": "Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market. Hybrid power purchase...",
     "link": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
