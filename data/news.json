@@ -1,5 +1,170 @@
 [
   {
+    "title": "BoS: Optimizing costs",
+    "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for BoS. Keep an eye out for the other categories being shared...",
+    "link": "https://www.pv-magazine.com/2026/12/09/bos-optimizing-costs/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Germany expects renewables to supply 59% of electricity in 2026",
+    "summary": "The German government forecasts 314.5 TWh of renewable electricity generation in 2026, up 7.9% year over year, with solar power output expected to reach 105.6 TWh and photovoltaic installations to add 18.5 GW. The post...",
+    "link": "https://www.pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": 276,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Voltec unveils framed solar module weighing just 7.5 kg",
+    "summary": "Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells...",
+    "link": "https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "South Korean utility rewards households for using power in solar hours",
+    "summary": "Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island's power prices during renewable surpluses. The post South...",
+    "link": "https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories",
+    "summary": "Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers. The post Egypt launches 1 GW rooftop...",
+    "link": "https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Peru unveils $11.1 billion power and grid investment pipeline",
+    "summary": "Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational...",
+    "link": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Wind",
+    "major": true
+  },
+  {
+    "title": "Work underway on 262 MW solar-plus-storage project in Romania",
+    "summary": "Eurowind Energy and Enevo have started construction of a 262 MW solar project to be paired with a 110 MW/440 MWh battery energy storage system in southern Romania. The post Work underway on 262 MW solar-plus-storage...",
+    "link": "https://www.pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Dualsun showcases residential solar module resistant to 5 cm hailstones",
+    "summary": "The 500 W all-black TOPCon module features reinforced glass supplied by French manufacturer Aurys and a guaranteed minimum efficiency of 22.15%. It is undergoing certification to qualify for France’s reduced VAT rate of...",
+    "link": "https://www.pv-magazine.com/2026/12/09/dualsun-showcases-residential-solar-module-resistant-to-5-cm-hailstones/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing",
+    "summary": "The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation...",
+    "link": "https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": 156,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Swiss lawmakers move to preserve minimum payments for solar",
+    "summary": "Switzerland's Council of States has voted to retain minimum remuneration for solar installations up to 150 kW, while rejecting an electricity agreement with the European Union that would deepen the country's integration...",
+    "link": "https://www.pv-magazine.com/2026/12/09/swiss-lawmakers-move-to-preserve-minimum-payments-for-solar/",
+    "source": "pv magazine",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Environmental Advocates Renew Support for Offshore Wind as America’s First Offshore Wind Project Reaches a Decade of Power",
+    "summary": "WASHINGTON, D.C. — Environmental advocates across the country are celebrating a momentous milestone in the fight against climate change and carbon-polluting fossil fuels — 10 years of offshore wind energy providing...",
+    "link": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
+    "source": "CleanTechnica",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": 840,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions",
+    "summary": "Recently passed bipartisan permitting reform will reduce development delays, put downward pressure on electricity prices and accelerate deployment WASHINGTON, D.C. — The United States surpassed 300 gigawatts direct...",
+    "link": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+    "source": "CleanTechnica",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": 840,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
+    "summary": "Policy change would also undermine investor confidence in UK at an ‘unprecedented’ scale, report finds Household energy bills could soar by up to £400 a year if Nigel Farage were to succeed in scrapping Great Britain’s...",
+    "link": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year",
+    "source": "The Guardian",
+    "date": "2026-12-09",
+    "edition": "global",
+    "region": 826,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Backgrounder: Canada secures 35 new partnerships to unlock $15.7 billion in critical minerals projects, surpassing over 100 deals under the Critical Minerals Resilience and Production Alliance",
+    "summary": "On December 9, 2026, following a meeting of the G7 ministers responsible for critical minerals, the Honourable Tim Hodgson, Minister of Energy and Natural Resources, highlighted 35 strategic partnerships and investments...",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-over-100-deals-under-the-critical-mi.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-09",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Canada secures 35 new partnerships to unlock $15.7 billion in critical minerals projects, surpassing more than 100 deals under the Critical Minerals Resilience and Production Alliance",
+    "summary": "Today, following a meeting of G7 ministers responsible for critical minerals, the Honourable Tim Hodgson, Minister of Energy and Natural Resources, announced 35 new Canadian partnerships and investments with 13...",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-r.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-09",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
     "title": "Sustainability: Promising potential",
     "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for Sustainability. Keep an eye out for the other categories...",
     "link": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
@@ -132,8 +297,8 @@
     "major": false
   },
   {
-    "title": "250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed By New BAAJA Reforms",
-    "summary": "Solar power advocates are looking forward to a fresh burst of activity once the new BAAJA permitting reforms kick in. The post 250 Gigawatts That s Gigawatts Of Solar Power Unleashed By New BAAJA Reforms appeared first...",
+    "title": "250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed As New BAAJA Reforms Approach",
+    "summary": "Solar power advocates are looking forward to a fresh burst of activity once the new BAAJA permitting reforms kick in. The post 250 Gigawatts That s Gigawatts Of Solar Power Unleashed As New BAAJA Reforms Approach...",
     "link": "https://cleantechnica.com/2026/12/08/solar-power-capacity-doubles-us-baaja-seia-report/",
     "source": "CleanTechnica",
     "date": "2026-12-08",
@@ -173,6 +338,17 @@
     "edition": "canada",
     "region": null,
     "category": "Research",
+    "major": false
+  },
+  {
+    "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
+    "summary": "Australia’s science agency once more finds electricity from solar and wind is the cheapest option – but the data is yet again being cherrypicked Sign up for climate and environment editor Adam Morton’s free Clear Air...",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+    "source": "The Guardian",
+    "date": "2026-12-08",
+    "edition": "global",
+    "region": 36,
+    "category": "Hydro",
     "major": false
   },
   {
@@ -1518,8 +1694,8 @@
     "major": false
   },
   {
-    "title": "SWTCH project modernizes older MURBs with more than 400 new EV chargers",
-    "summary": "Government incentives paid up to 80 per cent for 21 buildings, where load management software eliminated the need for electrical upgrades The post SWTCH project modernizes older MURBs with more than 400 new EV chargers...",
+    "title": "Groupe Denux modernizes older MURBs with more than 400 SWTCH EV chargers",
+    "summary": "Government incentives paid up to 80 per cent for 21 buildings, where load management software eliminated the need for electrical upgrades The post Groupe Denux modernizes older MURBs with more than 400 SWTCH EV chargers...",
     "link": "https://electricautonomy.ca/charging/multi-unit-buildings/2026-11-26/swtch-modernizes-murbs-400-new-chargers/",
     "source": "Electric Autonomy Canada",
     "date": "2026-11-26",
