@@ -1,5 +1,148 @@
 [
   {
+    "title": "Publisher’s pick: Building a global brand",
+    "summary": "After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Publisher's Pick category, chosen by pv magazine Managing Director...",
+    "link": "https://www.pv-magazine.com/2026/12/10/publishers-pick-building-a-global-brand/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
+    "summary": "Rystad Energy says it expects 159 GW of new battery storage and 462 GW of solar capacity additions worldwide in 2027, while rising battery penetration reshapes electricity price patterns and data centers drive...",
+    "link": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
+    "summary": "The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system. The post Masdar secures $0.02485/kWh tariff for Dubai...",
+    "link": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Australia’s Edify Energy wins 3.8 GWh across state tenders",
+    "summary": "Australian renewable energy developer Edify Energy has secured four long-term energy service agreements in New South Wales, covering 540 MW of solar and battery projects with 3,785 MWh of storage capacity. The post...",
+    "link": "https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": 826,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Chile receives 11 bids in 2.6 TWh annual electricity tender",
+    "summary": "Chile's 2026/01 electricity supply tender seeks 2,625 GWh per year for regulated customers under 15-year contracts starting in 2029 and 2030, with battery storage eligible to back supply obligations. The post Chile...",
+    "link": "https://www.pv-magazine.com/2026/12/10/chile-receives-11-bids-in-2-6-twh-annual-electricity-tender-2/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "EU targets solar inverters in push to cut high-risk dependencies",
+    "summary": "The European Commission has named inverters as one of two supply chains needing faster action under its new DiversifyEU package, citing dependency of 80% for solar inverters and 60% for battery storage inverters. The...",
+    "link": "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Swiss manufacturer installs 115 kW adaptive solar facade at new factory",
+    "summary": "Swiss pressure measurement technology company Keller Pressure has installed a 115 kWp adaptive solar facade at its new production facility in Winterthur, Switzerland, featuring 3,488 movable back-contact photovoltaic...",
+    "link": "https://www.pv-magazine.com/2026/12/10/swiss-manufacturer-installs-115-kwp-adaptive-solar-facade-at-new-factory/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Masdar inks PPA for 400 MW floating PV project in Malaysia",
+    "summary": "The floating solar array will be built on the reservoir home to the 944 MW Murum hydropower plant in the Malaysian state of Sarawak. The post Masdar inks PPA for 400 MW floating PV project in Malaysia appeared first on...",
+    "link": "https://www.pv-magazine.com/2026/12/10/masdar-inks-ppa-for-400-mw-floating-pv-project-in-malaysia/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Innovation",
+    "major": false
+  },
+  {
+    "title": "German study puts co-located battery revenues within 4% of standalone",
+    "summary": "German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time generation data...",
+    "link": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": 276,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Nicaragua targets 100 MW of battery storage capacity by June 2027",
+    "summary": "Nicaragua plans to install 100 MW of battery energy storage systems (BESS) by June 2027, with six-and-a-half-hour discharge duration, as the government also targets nearly 400 MW of installed solar capacity by 2027-28...",
+    "link": "https://www.pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027/",
+    "source": "pv magazine",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Making Energy and Water Affordable: A Policy Agenda for Michigan’s New Leadership",
+    "summary": "Voters demanded relief. Here s how Lansing can deliver it. From NRDC Expert Blog. By Derrell E. Slaughter, Michigan Policy Director, Climate Energy; Cyndi Roper, Senior Policy Advocate, Environmental Health; Abby Clark...",
+    "link": "https://cleantechnica.com/2026/12/10/making-energy-and-water-affordable-a-policy-agenda-for-michigans-new-leadership/",
+    "source": "CleanTechnica",
+    "date": "2026-12-10",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Parliamentary Secretary Guay to make clean energy announcement",
+    "summary": "Claude Guay, Parliamentary Secretary to the Honourable Tim Hodgson, Minister of Energy and Natural Resources, will make a clean energy funding announcement.",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/parliamentary-secretary-guay-to-make-clean-energy-announcement.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-10",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "The EV & Charging Expo returns May 5-6, 2027 for its fifth year",
+    "summary": "Canada’s flagship expo and conference gathers business and government leaders to drive Canada's transition to electric transportation The post The EV Charging Expo returns May 5-6, 2027 for its fifth year appeared first...",
+    "link": "https://electricautonomy.ca/events/ev-and-charging-expo/2026-12-10/the-ev-charging-expo-returns-may-5-6-2027-for-its-fifth-year/",
+    "source": "Electric Autonomy Canada",
+    "date": "2026-12-10",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
     "title": "BoS: Optimizing costs",
     "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for BoS. Keep an eye out for the other categories being shared...",
     "link": "https://www.pv-magazine.com/2026/12/09/bos-optimizing-costs/",
