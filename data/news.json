@@ -1,5 +1,115 @@
 [
   {
+    "title": "Canada funds AI charging, grid codes and community solar projects",
+    "summary": "Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia...",
+    "link": "https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
+    "summary": "The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease...",
+    "link": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": true
+  },
+  {
+    "title": "Dracula Technologies launches organic PV integration program for connected devices",
+    "summary": "The French manufacturer is offering device makers light monitoring, energy consumption analysis and module sizing services, alongside power management design and prototyping. The initiative aims to simplify the...",
+    "link": "https://www.pv-magazine.com/2026/12/17/dracula-technologies-launches-organic-pv-integration-program-for-connected-devices/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Malaysia extends residential solar rebates, launches PV incentive scheme for religious and welfare organizations",
+    "summary": "Malaysia has extended its SuRIA Home residential solar rebate programme until March 2027 and launched a MYR 150 million incentive scheme for rooftop PV at places of worship and welfare organizations. The measures build...",
+    "link": "https://www.pv-magazine.com/2026/12/17/malaysia-extends-residential-solar-rebates-launches-pv-incentive-scheme-for-religious-and-welfare-organizations/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "What if we store water, cold and heat instead of electricity?",
+    "summary": "As renewable energy penetration increases, industrial infrastructure may need to be designed around a new paradigm: shifting electricity consumption rather than storing electricity itself. From desalination plants to...",
+    "link": "https://www.pv-magazine.com/2026/12/17/what-if-we-store-water-cold-and-heat-instead-of-electricity/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Irish solar capture rates plummet to record low of 81% in 2026",
+    "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will...",
+    "link": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Solar drives generation record for UK renewables",
+    "summary": "Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from...",
+    "link": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "EU warns member states over transposing building energy rules",
+    "summary": "The European Commission has issued reasoned opinions to ten EU member states for failing to fully transpose the revised Energy Performance of Buildings Directive, which includes requirements for solar installations on...",
+    "link": "https://www.pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Onyx completes 16.64 kW solar glass installation at historic building in Spain",
+    "summary": "The Spanish BIPV specialist has supplied 491 square meters of semitransparent photovoltaic glass for the renovation of an 18th-century building in Toledo, Spain. The installation features 216 amorphous silicon modules...",
+    "link": "https://www.pv-magazine.com/2026/12/17/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": 724,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Solar takes off at Glasgow Airport",
+    "summary": "Glasgow Airport in Scotland has completed a 10 MW solar installation expected to cover up to 25% of its electricity demand. The project was delivered under a power purchase agreement (PPA), with no upfront capital...",
+    "link": "https://www.pv-magazine.com/2026/12/17/solar-takes-off-at-glasgow-airport/",
+    "source": "pv magazine",
+    "date": "2026-12-17",
+    "edition": "global",
+    "region": 826,
+    "category": "Solar",
+    "major": false
+  },
+  {
     "title": "Rising costs, new risks",
     "summary": "Jesse Pichel and Lev Seleznov of Roth Capital Partners see a real path to extending the US investment tax credit (ITC) and 45X tax credits. But the window to get it done would be narrow and the cost of missing it is...",
     "link": "https://www.pv-magazine.com/2026/12/16/rising-costs-new-risks/",
@@ -129,6 +239,39 @@
     "edition": "global",
     "region": null,
     "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Backgrounder: Canada invests in modelling to build an affordable, reliable energy future",
+    "summary": "On December 16, 2026, the Government of Canada announced more than $3 million in funding for five energy modelling projects funded by the Energy Innovation Program’s National Energy Systems Modelling Call, which...",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-16",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Canada invests in modelling to build an affordable, reliable energy future",
+    "summary": "Today, the Honourable Greg Fergus, on behalf of the Honourable Tim Hodgson, Minister of Energy and Natural Resources, announced more than $3 million in funding for energy modelling projects that will advance open-source...",
+    "link": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html",
+    "source": "Natural Resources Canada",
+    "date": "2026-12-16",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
+    "title": "Canada’s EV battery recycling gap is a sovereignty problem",
+    "summary": "With no commercial black mass refinery at home, Canada sends its spent battery material to the U.S., where a new rule bars it from leaving The post Canada’s EV battery recycling gap is a sovereignty problem appeared...",
+    "link": "https://electricautonomy.ca/ev-supply-chain/recycling/2026-12-16/canada-battery-recycling-sovereignty-problem/",
+    "source": "Electric Autonomy Canada",
+    "date": "2026-12-16",
+    "edition": "canada",
+    "region": null,
+    "category": "Storage",
     "major": false
   },
   {
