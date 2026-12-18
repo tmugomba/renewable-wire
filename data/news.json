@@ -1,5 +1,137 @@
 [
   {
+    "title": "German Bundesrat approves 2027 renewables law and grid package",
+    "summary": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the...",
+    "link": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": 276,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "UK government pauses grid connection offers beyond 2030",
+    "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains...",
+    "link": "https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": 826,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Sodium-ion battery storage enters China’s data center market",
+    "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine...",
+    "link": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": 156,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
+    "summary": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy...",
+    "link": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": 392,
+    "category": "Hydro",
+    "major": false
+  },
+  {
+    "title": "Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions",
+    "summary": "Shanghai and Hubei have awarded 2,134.7 GWh of solar electricity under their 2027 renewable energy mechanism price auctions, selecting a combined 86,565 PV projects. The clearing prices were CNY 0.390/kWh ($0.0574/kWh)...",
+    "link": "https://www.pv-magazine.com/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": 156,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Uniper’s first UK solar farm enters commercial operation in Staffordshire",
+    "summary": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station...",
+    "link": "https://www.pv-magazine.com/2026/12/18/unipers-first-uk-solar-farm-enters-commercial-operation-in-staffordshire/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": 276,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Poland’s solar capacity to overtake coal in 2027",
+    "summary": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments. The post Poland’s solar capacity to overtake...",
+    "link": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
+    "summary": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C I market. The post Ampyr Distributed Energy acquires controlling stake in...",
+    "link": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Japan funds perovskite control and battery inspection startup studies",
+    "summary": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray...",
+    "link": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": 392,
+    "category": "Innovation",
+    "major": false
+  },
+  {
+    "title": "UK startup raises £2.4 million for AI-powered solar forecasting",
+    "summary": "SKAIY founders say its forecasting technology, combining ground-based sky cameras and AI to predict changes in solar generation up to an hour ahead, is currently being installed across more than 500 MW of solar...",
+    "link": "https://www.pv-magazine.com/2026/12/18/uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+    "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes...",
+    "link": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+    "source": "CleanTechnica",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+    "summary": "Plans on energy and low-carbon housing are welcome but there is little mention of net zero or nature Cutting energy bills, building low-carbon council houses, reducing train fares and helping North Sea workers find jobs...",
+    "link": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+    "source": "The Guardian",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": null,
+    "category": "Research",
+    "major": false
+  },
+  {
     "title": "Canada funds AI charging, grid codes and community solar projects",
     "summary": "Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia...",
     "link": "https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects/",
@@ -107,6 +239,17 @@
     "edition": "global",
     "region": 826,
     "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "ZEV market share jumps to 13.7 per cent in Q3: StatsCan",
+    "summary": "A 28 per cent rise from Q2 makes the highest ZEV share since Q4 2024, with five provinces posting records The post ZEV market share jumps to 13.7 per cent in Q3: StatsCan appeared first on Electric Autonomy Canada .",
+    "link": "https://electricautonomy.ca/data-trackers/ev-sales-data/2026-12-17/zev-13-7-per-cent-q3-statscan/",
+    "source": "Electric Autonomy Canada",
+    "date": "2026-12-17",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
     "major": false
   },
   {
