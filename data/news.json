@@ -1,5 +1,126 @@
 [
   {
+    "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+    "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association...",
+    "link": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/",
+    "source": "pv magazine",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": 840,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "New metric assesses pole-mounted solar performance based on footprint",
+    "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed...",
+    "link": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/",
+    "source": "pv magazine",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
+    "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of...",
+    "link": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself/",
+    "source": "pv magazine",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+    "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in...",
+    "link": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/",
+    "source": "pv magazine",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+    "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels. The post...",
+    "link": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/",
+    "source": "pv magazine",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+    "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post...",
+    "link": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/",
+    "source": "pv magazine",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": 356,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Storage takes center stage in Italy",
+    "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced...",
+    "link": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
+    "source": "pv magazine",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": true
+  },
+  {
+    "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power",
+    "summary": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering communities across the Northeast. State Representatives Joe...",
+    "link": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/",
+    "source": "CleanTechnica",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": 840,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
+    "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels...",
+    "link": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
+    "source": "CleanTechnica",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": 392,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Solar & Storage Industry Statement on Senate Passage of Farm Bill",
+    "summary": "Farm, Food, and National Security Act of 2026 Now Heads to President s Desk WASHINGTON D.C. — Following is a statement from Tim Pawlenty, CEO of the Solar Energy Industries Association (SEIA) on Senate passage of the...",
+    "link": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/",
+    "source": "CleanTechnica",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
+    "summary": "SEOUL, South Korea — Hyundai Motor Group (the Group) has signed investment agreements with the Saemangeum Development and Investment Agency (SDIA), Jeonbuk State, Gunsan City and other relevant organizations for the...",
+    "link": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/",
+    "source": "CleanTechnica",
+    "date": "2026-12-19",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
     "title": "German Bundesrat approves 2027 renewables law and grid package",
     "summary": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the...",
     "link": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/",
@@ -129,6 +250,17 @@
     "edition": "global",
     "region": null,
     "category": "Research",
+    "major": false
+  },
+  {
+    "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
+    "summary": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed. The post France-Ireland electricity...",
+    "link": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action/",
+    "source": "pv magazine",
+    "date": "2026-12-18",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
     "major": false
   },
   {
@@ -2086,7 +2218,7 @@
     "date": "2026-12-02",
     "edition": "global",
     "region": 840,
-    "category": "Solar",
+    "category": "Wind",
     "major": false
   },
   {
@@ -2350,7 +2482,7 @@
     "date": "2026-11-30",
     "edition": "global",
     "region": 36,
-    "category": "Solar",
+    "category": "Wind",
     "major": false
   },
   {
