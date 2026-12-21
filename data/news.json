@@ -1,5 +1,115 @@
 [
   {
+    "title": "Bolivia establishes renewable energy and storage auctions",
+    "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on...",
+    "link": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers",
+    "summary": "The 9.99 MW site on a former coalfield supplies electricity directly to businesses via Evolve Energy. Supply arrangement uses license exemption for smaller generators. The post South Wales solar farm bypasses wholesale...",
+    "link": "https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": 826,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "New York governor vetoes plug-in solar legislation",
+    "summary": "New York Governor Kathy Hochul has vetoed legislation that would have exempted certified plug-in solar devices of up to 1,200 W from standard utility interconnection requirements in New York, citing fire and electrical...",
+    "link": "https://www.pv-magazine.com/2026/12/21/new-york-governor-vetoes-plug-in-solar-legislation/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
+    "summary": "Intertek CEA says the US government's Section 232 national security investigation into battery imports will most likely end in a 25% tariff, or in minimum import prices of $95/kWh for cells and $180/kWh for...",
+    "link": "https://www.pv-magazine.com/2026/12/21/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
+    "summary": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in...",
+    "link": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": 276,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "How a 350 MW solar farm in China powered its own maintenance",
+    "summary": "Sungrow says a single 3.2 MW array and 20 MWh of batteries formed an islanded microgrid that powered crews at CHN Energy's Puxi plant for nearly a month. The post How a 350 MW solar farm in China powered its own...",
+    "link": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": 156,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
+    "summary": "The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2...",
+    "link": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": null,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "AI data centers to drive new global storage demand in 2035",
+    "summary": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy...",
+    "link": "https://www.pv-magazine.com/2026/12/21/ai-data-centers-to-drive-new-global-storage-demand-in-2035/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Pakistan’s solar capacity to nearly double by 2035",
+    "summary": "GlobalData finds that Pakistan’s rapid build out of distributed solar has pushed grid demand below 2021 levels, adding to financial challenges facing the power sector. The post Pakistan’s solar capacity to nearly double...",
+    "link": "https://www.pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Genex secures extra funding for 250 MW Australian pumped hydro project",
+    "summary": "Genex Power has secured an additional AUD 100 million ($64.7 million) in financing for its 250 MW/2 GWh Kidston pumped hydro project in Australia, bringing total project funding from the federal government to AUD 710...",
+    "link": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project/",
+    "source": "pv magazine",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": 36,
+    "category": "Hydro",
+    "major": false
+  },
+  {
     "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
     "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association...",
     "link": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/",
