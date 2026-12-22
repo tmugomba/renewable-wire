@@ -1,5 +1,126 @@
 [
   {
+    "title": "Germany awards 2.23 GW in oversubscribed solar auction",
+    "summary": "Germany's Federal Network Agency (Bundesnetzagentur) awarded 247 ground-mounted solar projects in its final 2026 tender, with a volume-weighted average award price of €0.0448 ($0.048)/kWh, down from €0.0479/kWh in the...",
+    "link": "https://www.pv-magazine.com/2026/12/22/germany-awards-2-23-gw-in-oversubscribed-solar-auction/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": 276,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Global database tracks nearly 5,000 battery storage projects",
+    "summary": "Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project development status. The...",
+    "link": "https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+    "summary": "Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power...",
+    "link": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Who pays to protect a battery project’s revenue start date?",
+    "summary": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case. The post Who pays to...",
+    "link": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
+    "summary": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam. The post Laos weighs 3.28 GW solar project with 6.56 GWh of...",
+    "link": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Hydro",
+    "major": false
+  },
+  {
+    "title": "Spanish solar capture price reaches €121.11/MWh in November",
+    "summary": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average. Scheduled solar generation fell from 3.70 TWh to 3.15 TWh between the base and...",
+    "link": "https://www.pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": 724,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Urea-based solvent strips EVA from end-of-life PV modules in 10 minutes",
+    "summary": "Researchers say a urea–lauric acid deep eutectic solvent can separate EVA encapsulant from crystalline silicon modules at 62.3 C in 10 minutes, though at more than four times the processing cost of a slower urea-based...",
+    "link": "https://www.pv-magazine.com/2026/12/22/urea-based-solvent-strips-eva-from-end-of-life-pv-modules-in-10-minutes/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Ofgem cyberattack creates solar payment uncertainty for UK households",
+    "summary": "Latest attack on UK energy sector sees Ofgem take feed-in tariff register offline. It follows Prime Minister Andy Burnham’s claim that Russia’s federal security services carried out a cyberattack on UK energy...",
+    "link": "https://www.pv-magazine.com/2026/12/22/ofgem-cyberattack-creates-solar-payment-uncertainty-for-uk-households/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Solar, storage could strengthen Western Balkans’ energy security amid supply pressures",
+    "summary": "Solar and battery storage could offer a route to greater energy security as winter electricity supply pressures across the Western Balkans expose the region's reliance on ageing coal plants and weather-dependent...",
+    "link": "https://www.pv-magazine.com/2026/12/22/solar-storage-could-strengthen-western-balkans-energy-security-amid-supply-pressures/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
+    "summary": "Aurora Energy Research forecasts solar curtailment of 14% to 29% and wind curtailment of 6% to 13% in northeastern Brazil in 2029, highlighting revenue uncertainty that could undermine renewable energy investment. The...",
+    "link": "https://www.pv-magazine.com/2026/12/22/brazil-solar-curtailment-forecast-ranges-from-14-to-29-in-2029/",
+    "source": "pv magazine",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": 76,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
+    "summary": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer...",
+    "link": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
+    "source": "CleanTechnica",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
     "title": "Bolivia establishes renewable energy and storage auctions",
     "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on...",
     "link": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions/",
@@ -107,6 +228,28 @@
     "edition": "global",
     "region": 36,
     "category": "Hydro",
+    "major": false
+  },
+  {
+    "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
+    "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy...",
+    "link": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
+    "source": "CleanTechnica",
+    "date": "2026-12-21",
+    "edition": "global",
+    "region": 840,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Ikea Canada passes one million zero-emission deliveries, but challenges remain",
+    "summary": "Furniture retailer made 568,000 electric deliveries in fiscal 2026 alone, but hitting 90 per cent will take longer-range trucks and more charging along routes The post Ikea Canada passes one million zero-emission...",
+    "link": "https://electricautonomy.ca/fleets/commercial-electric-vehicles/2026-12-21/ikea-one-million-zev-deliveries/",
+    "source": "Electric Autonomy Canada",
+    "date": "2026-12-21",
+    "edition": "canada",
+    "region": null,
+    "category": "Research",
     "major": false
   },
   {
