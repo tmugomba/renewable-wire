@@ -1,5 +1,137 @@
 [
   {
+    "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
+    "summary": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision...",
+    "link": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": 276,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Italy awards 12 GW of battery storage in record capacity auction",
+    "summary": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can...",
+    "link": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": true
+  },
+  {
+    "title": "SEG Solar plans automated HJT module factory in Texas",
+    "summary": "SEG Solar plans to invest $350 million in a new 700,000-square-foot module factory in Greater Houston, Texas, as it expands its US manufacturing capacity to a planned 14.6 GW. The post SEG Solar plans automated HJT...",
+    "link": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Hail damages up to 70% of panels at 305 MW Argentine solar park",
+    "summary": "YPF Luz says daily generation at its 305 MW El Quemado solar park in Mendoza, Argentina, fell 72% after a Dec. 7 hailstorm, with full operating capacity expected to be restored in the first quarter of 2027. The post...",
+    "link": "https://www.pv-magazine.com/2026/12/23/hail-damages-up-to-70-of-panels-at-305-mw-argentine-solar-park/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
+    "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver...",
+    "link": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Australia revives AUD 24.7 million solar recycling pilot",
+    "summary": "Australia's federal government will relaunch its national solar panel recycling pilot in 2027, offering AUD 24.7 million ($16.05 million) in competitive grants to support collection and recycling of nearly 250,000...",
+    "link": "https://www.pv-magazine.com/2026/12/23/australia-revives-aud-24-7-million-solar-recycling-pilot/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": 36,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Bosch launches developer portal for heat pump integration",
+    "summary": "Bosch Home Comfort Group has introduced a developer portal offering cloud-based and local interfaces for heating systems. The platform supports PV self-consumption optimization, home energy management and building...",
+    "link": "https://www.pv-magazine.com/2026/12/23/bosch-launches-developer-portal-for-heat-pump-integration/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Italy awards 5 GW of solar and wind capacity in FerX auction",
+    "summary": "Italy has awarded 3.65 GW of solar capacity and 1.42 GW of wind power in the first competitive procedures under its final FerX scheme, with weighted average award prices of €61.39 ($65.54)/MWh for standard solar PV and...",
+    "link": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "Shell sells US solar developer stake to investment funds",
+    "summary": "Shell has agreed to exit a US solar and storage developer it first backed in 2018, selling its stake to funds managed by US investment firm Apollo for $1.46 billion. The post Shell sells US solar developer stake to...",
+    "link": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Silfab Solar seeks buyer under creditor protection",
+    "summary": "Silfab Solar and some of its US subsidiaries have entered court-supervised restructuring proceedings in Canada and the United States to find a buyer while keeping their factories running. The post Silfab Solar seeks...",
+    "link": "https://www.pv-magazine.com/2026/12/23/silfab-solar-seeks-buyer-under-creditor-protection/",
+    "source": "pv magazine",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": 840,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
+    "summary": "Over the past few months, I had the opportunity to tour two of the most advanced vehicle assembly factories in the world with BMW and XPENG. Both factories produce premium vehicles intended for global audiences. The...",
+    "link": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
+    "source": "CleanTechnica",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
+    "summary": "After a decade of hurdles, Kilbirnie in North Ayrshire has built the country’s first subsidy-free turbine, forecast to earn £15m over 25 years Wind turbines line the green hills beyond the ​North Ayrshire town of...",
+    "link": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
+    "source": "The Guardian",
+    "date": "2026-12-23",
+    "edition": "global",
+    "region": 826,
+    "category": "Wind",
+    "major": false
+  },
+  {
     "title": "Germany awards 2.23 GW in oversubscribed solar auction",
     "summary": "Germany's Federal Network Agency (Bundesnetzagentur) awarded 247 ground-mounted solar projects in its final 2026 tender, with a volume-weighted average award price of €0.0448 ($0.048)/kWh, down from €0.0479/kWh in the...",
     "link": "https://www.pv-magazine.com/2026/12/22/germany-awards-2-23-gw-in-oversubscribed-solar-auction/",
@@ -118,6 +250,28 @@
     "edition": "global",
     "region": null,
     "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did",
+    "summary": "The leading independent solar power producer Silicon Ranch, known for its farm-friendly business model, says good-bye to Shell, hello to Apollo. The post Shell Ditches Leading Independent Solar Power Producer Silicon...",
+    "link": "https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing/",
+    "source": "CleanTechnica",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "UK grid operator says it may need more cash as balancing costs rise",
+    "summary": "Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance Great Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on. The...",
+    "link": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+    "source": "The Guardian",
+    "date": "2026-12-22",
+    "edition": "global",
+    "region": 826,
+    "category": "Research",
     "major": false
   },
   {
