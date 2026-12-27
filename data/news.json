@@ -1,5 +1,38 @@
 [
   {
+    "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+    "summary": "I ve been driving electric for 15 years, and lately I ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds...",
+    "link": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
+    "source": "CleanTechnica",
+    "date": "2026-12-27",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+    "summary": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to...",
+    "link": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+    "source": "CleanTechnica",
+    "date": "2026-12-27",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
+    "summary": "With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity grid Sign up for climate and environment editor Adam Morton’s free Clear...",
+    "link": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
+    "source": "The Guardian",
+    "date": "2026-12-27",
+    "edition": "global",
+    "region": 36,
+    "category": "Hydro",
+    "major": false
+  },
+  {
     "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
     "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small...",
     "link": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
@@ -8,6 +41,17 @@
     "edition": "global",
     "region": null,
     "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Don’t Count The US Wind Industry Out Yet",
+    "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don t Count The US Wind Industry Out Yet...",
+    "link": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
+    "source": "CleanTechnica",
+    "date": "2026-12-26",
+    "edition": "global",
+    "region": null,
+    "category": "Wind",
     "major": false
   },
   {
@@ -1580,7 +1624,7 @@
     "date": "2026-12-12",
     "edition": "global",
     "region": 36,
-    "category": "Solar",
+    "category": "Wind",
     "major": false
   },
   {
@@ -1591,7 +1635,7 @@
     "date": "2026-12-12",
     "edition": "global",
     "region": 36,
-    "category": "Solar",
+    "category": "Wind",
     "major": false
   },
   {
