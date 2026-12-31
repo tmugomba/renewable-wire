@@ -1,5 +1,148 @@
 [
   {
+    "title": "Italian capacity market winners detail awards ahead of Terna report",
+    "summary": "Energy companies Zelestra, Edison, A2A and GreenGo have announced their awards in Italy’s 2028 capacity market auction, although grid operator Terna has not named any winners. The post Italian capacity market winners...",
+    "link": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Swiss energy communities could unlock 650 MW of additional solar",
+    "summary": "Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that electricity sharing...",
+    "link": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
+    "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding...",
+    "link": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+    "summary": "Iron-air batteries attracted commercial agreements covering tens of gigawatt-hours this year, but the multi-day technology still has little public operating data to show. The post Energy Shifts 2026: Iron-air storage...",
+    "link": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Waaree expands solar glass supply with new manufacturing venture in India",
+    "summary": "Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production. The post Waaree expands solar glass...",
+    "link": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": 356,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "South Korea designates 14 microgrid zones, four with flow batteries",
+    "summary": "The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading. The post South Korea...",
+    "link": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": true
+  },
+  {
+    "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+    "summary": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the...",
+    "link": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+    "summary": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate. The post Energy Shifts 2026: CATL s 60 GWh deal puts...",
+    "link": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+    "summary": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a...",
+    "link": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": 724,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+    "summary": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run. The post Chinese machines behind US solar push could add 30...",
+    "link": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+    "source": "pv magazine",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": 156,
+    "category": "Solar",
+    "major": false
+  },
+  {
+    "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
+    "summary": "Cleantechnica has been covering the development of China s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing...",
+    "link": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
+    "source": "CleanTechnica",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": 156,
+    "category": "Wind",
+    "major": false
+  },
+  {
+    "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+    "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India...",
+    "link": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+    "source": "CleanTechnica",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": 356,
+    "category": "Storage",
+    "major": false
+  },
+  {
+    "title": "PowerStead Heads to Virginia to Help Cut Electric Bills Under Jan. 1 Plug-in Solar Law",
+    "summary": "The veteran-owned company is developing solar kits for sunny balconies, decks, patios and yards ARLINGTON, Virginia — PowerStead Energy plans to bring its plug-in solar kits to Virginia as a new state law makes it...",
+    "link": "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law/",
+    "source": "CleanTechnica",
+    "date": "2026-12-31",
+    "edition": "global",
+    "region": null,
+    "category": "Solar",
+    "major": false
+  },
+  {
     "title": "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
     "summary": "Developer Zelestra will supply Swiss energy company Axpo with solar power and energy for peak demand from three hybrid projects in Spain. The post Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage...",
     "link": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
